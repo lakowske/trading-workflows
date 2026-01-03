@@ -1,0 +1,31 @@
+{
+  "name": "trading-workflows",
+  "description": "Trading review and analysis workflows",
+  "version": "0.1.0",
+  "category": "trading",
+  "format": "claude-code",
+  "commands": [
+    {
+      "name": "drc",
+      "file": "commands/drc.md",
+      "description": "Create or update a Daily Report Card (DRC) for trading performance review"
+    },
+    {
+      "name": "retrospective",
+      "file": "commands/retrospective.md",
+      "description": "Review today's trading session with charts and trades analysis"
+    },
+    {
+      "name": "weekly-review",
+      "file": "commands/weekly-review.md",
+      "description": "Generate a weekly trading performance review from daily report cards"
+    },
+    {
+      "name": "monthly-review",
+      "file": "commands/monthly-review.md",
+      "description": "Generate a monthly trading performance review from daily report cards"
+    }
+  ],
+  "skills": [],
+  "binaries": []
+}
